@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Interactive Profile</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <!-- PROFILE -->
+    <h2>Profile</h2>
+    <img id="profilePic" src="mypic.jpg">
+    <input type="file" id="fileInput" hidden>
+
+    <h1 id="name">John Emmanuel Mingoa</h1>
+    <button onclick="editText('name')">Edit Name</button>
+
+    <p id="bio">This is my bio.</p>
+    <button onclick="editText('bio')">Edit Bio</button>
+
+    <!-- SKILLS -->
+    <h2>Skills</h2>
+    <ul id="skills">
+        <li draggable="true">Cooking</li>
+        <li draggable="true">Swimming</li>
+        <li draggable="true">Climbing</li>
+    </ul>
+    <button onclick="addItem('skills')">Add Skill</button>
+    <button onclick="deleteSelected('skills')">Delete Skill</button>
+
+    <!-- EDUCATION -->
+    <h2>Education</h2>
+    <div id="education">
+        <p contenteditable="true">Partido State University | BSIT-2D | 2025-2026</p>
+    </div>
+    <button onclick="addEducation()">Add Education</button>
+
+    <!-- HOBBIES -->
+    <h2>Hobbies</h2>
+    <ul id="hobbies">
+        <li draggable="true">Singing</li>
+        <li draggable="true">Gaming</li>
+        <li draggable="true">Traveling</li>
+    </ul>
+    <button onclick="addItem('hobbies')">Add Hobby</button>
+    <button onclick="deleteSelected('hobbies')">Delete Hobby</button>
+
+    <!-- RESET -->
+    <br><br>
+    <button onclick="resetData()">Reset</button>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
